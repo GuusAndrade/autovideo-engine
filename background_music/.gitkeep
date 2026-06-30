@@ -1,0 +1,2 @@
+# Trilha de fundo (MP3/WAV) — o pipeline sorteia uma faixa daqui.
+# Se a pasta estiver vazia, configure JAMENDO_CLIENT_ID no .env para busca automática.

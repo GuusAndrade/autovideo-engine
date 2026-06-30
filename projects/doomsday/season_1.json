@@ -1,0 +1,97 @@
+{
+  "series": {
+    "id": "doomsday_files",
+    "name": "The Doomsday Files",
+    "season": 1,
+    "tagline": "Impossible disasters. Real physics. One simulation at a time.",
+    "format": "simulation_documentary",
+    "duration_target": "8:00",
+    "language": "en-US",
+    "voice": "am_michael",
+    "tts_provider": "kokoro",
+    "music_style": "cinematic suspense"
+  },
+  "episodes": [
+    {
+      "number": "001",
+      "doomsday_file": "001",
+      "slug": "the_sun_disappears",
+      "title": "The Sun Disappears",
+      "status": "planned",
+      "script": "scripts/001_the_sun_disappears.json"
+    },
+    {
+      "number": "002",
+      "doomsday_file": "002",
+      "slug": "earth_stops_spinning",
+      "title": "Earth Stops Spinning",
+      "status": "draft",
+      "script": "scripts/002_earth_stops_spinning.json",
+      "notes": "V2 JSON completo — 52 cenas, ~1100 palavras. Pronto para render."
+    },
+    {
+      "number": "003",
+      "doomsday_file": "003",
+      "slug": "the_moon_explodes",
+      "title": "The Moon Explodes",
+      "status": "planned",
+      "script": "scripts/003_the_moon_explodes.json"
+    },
+    {
+      "number": "004",
+      "doomsday_file": "004",
+      "slug": "gravity_doubles",
+      "title": "Gravity Doubles",
+      "status": "planned",
+      "script": "scripts/004_gravity_doubles.json"
+    },
+    {
+      "number": "005",
+      "doomsday_file": "005",
+      "slug": "oxygen_disappears",
+      "title": "Oxygen Disappears",
+      "status": "planned",
+      "script": "scripts/005_oxygen_disappears.json"
+    },
+    {
+      "number": "006",
+      "doomsday_file": "006",
+      "slug": "the_core_cools_down",
+      "title": "The Core Cools Down",
+      "status": "planned",
+      "script": "scripts/006_the_core_cools_down.json"
+    },
+    {
+      "number": "007",
+      "doomsday_file": "007",
+      "slug": "black_hole_solar_system",
+      "title": "A Black Hole Enters the Solar System",
+      "status": "planned",
+      "script": "scripts/007_black_hole_solar_system.json"
+    },
+    {
+      "number": "008",
+      "doomsday_file": "008",
+      "slug": "earth_stops_orbiting",
+      "title": "Earth Stops Orbiting the Sun",
+      "status": "planned",
+      "script": "scripts/008_earth_stops_orbiting.json"
+    },
+    {
+      "number": "009",
+      "doomsday_file": "009",
+      "slug": "oceans_evaporate",
+      "title": "The Oceans Evaporate",
+      "status": "planned",
+      "script": "scripts/009_oceans_evaporate.json"
+    },
+    {
+      "number": "010",
+      "doomsday_file": "010",
+      "slug": "humans_become_immortal",
+      "title": "Humans Suddenly Become Immortal",
+      "status": "planned",
+      "script": "scripts/010_humans_become_immortal.json"
+    }
+  ]
+}

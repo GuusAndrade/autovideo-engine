@@ -1,0 +1,19 @@
+{
+  "id": "stock",
+  "name": "The Doomsday Files",
+  "pipeline": "stock",
+  "defaults": {
+    "ken_burns_enabled": false,
+    "crossfade_enabled": false,
+    "color_grade_preset": "documentary_dark",
+    "background_music_volume": 0.15,
+    "background_music_subdir": "stock",
+    "background_music_tags": [
+      "cinematic+ambient",
+      "documentary+suspense",
+      "dark+atmospheric",
+      "epic+dramatic",
+      "space+ambient"
+    ]
+  }
+}

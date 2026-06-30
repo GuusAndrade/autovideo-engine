@@ -1,0 +1,99 @@
+{
+  "character": "Atlas",
+  "version": 1,
+  "emotions": {
+    "neutral": "character/neutral.png",
+    "thoughtful": "character/thoughtful.png",
+    "serious": "character/serious.png",
+    "determined": "character/determined.png",
+    "running": "character/running_serious.png",
+    "running_happy": "character/running_happy.png",
+    "scared": "character/scared.png"
+  },
+  "emotion_aliases": {
+    "neutro": "neutral",
+    "pensativo": "thoughtful",
+    "serio": "serious",
+    "determinado": "determined",
+    "correndo": "running",
+    "correndo_feliz": "running_happy",
+    "correndo_determinado": "running",
+    "assustado": "scared",
+    "feliz": "determined",
+    "happy": "determined"
+  },
+  "backgrounds": {
+    "apartment": "backgrounds/apartment.png",
+    "empty_city": "backgrounds/empty_city.png",
+    "destroyed_earth": "backgrounds/destroyed_earth.png",
+    "spaceship": "backgrounds/spaceship.png",
+    "command_center": "backgrounds/command_center.png",
+    "mars": "backgrounds/mars.png",
+    "lab": "backgrounds/lab.png"
+  },
+  "background_aliases": {
+    "apartamento": "apartment",
+    "cidade": "empty_city",
+    "cidade_vazia": "empty_city",
+    "terra_destruida": "destroyed_earth",
+    "nave": "spaceship",
+    "ponte_nave": "spaceship",
+    "centro_comando": "command_center",
+    "sala_comando": "command_center",
+    "laboratorio": "lab",
+    "marte": "mars"
+  },
+  "cameras": {
+    "slow_zoom": {
+      "motion": "zoom_in",
+      "scale": 1.12,
+      "upscale": 8,
+      "render_scale": 2.0
+    },
+    "pan_left": {
+      "motion": "pan_left",
+      "pan_fraction": 0.04,
+      "upscale": 8,
+      "render_scale": 2.0
+    },
+    "pan_right": {
+      "motion": "pan_right",
+      "pan_fraction": 0.04,
+      "upscale": 8,
+      "render_scale": 2.0
+    },
+    "tracking": {
+      "motion": "pan_right",
+      "pan_fraction": 0.05,
+      "upscale": 8,
+      "render_scale": 2.0
+    },
+    "static": {
+      "motion": "none",
+      "scale": 1.0
+    }
+  },
+  "composition": {
+    "character_scale": 0.55,
+    "character_anchor": "bottom_center",
+    "character_margin_bottom": 40,
+    "flip_running_left": true,
+    "matte_mode": "auto",
+    "matte_threshold": 22,
+    "matte_white_threshold": 35,
+    "character_upscale": 2,
+    "character_sharpen": true
+  },
+  "defaults": {
+    "emotion": "neutral",
+    "background": "apartment",
+    "camera": "slow_zoom"
+  },
+  "missing": {
+    "emotions": [],
+    "backgrounds": [
+      "library",
+      "city"
+    ]
+  }
+}

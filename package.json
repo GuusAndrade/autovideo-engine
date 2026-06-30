@@ -1,0 +1,14 @@
+{
+  "name": "autovideo-engine",
+  "private": true,
+  "description": "HyperFrames (canal eternal). Editly opcional — instale à parte se precisar.",
+  "optionalDependencies": {
+    "editly": "^0.14.2"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "ffprobe-installer": "^2.1.5",
+    "hyperframes": "0.6.114"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,37 @@
+{
+  "id": "eternal",
+  "name": "Encontros Eternos / Eternal Encounters",
+  "pipeline": "dialogue",
+  "defaults": {
+    "ken_burns_enabled": true,
+    "ken_burns_zoom": 0.10,
+    "crossfade_enabled": false,
+    "clip_fade_duration": 0.35,
+    "color_grade_enabled": true,
+    "color_grade_preset": "eternal_warm",
+    "sharpen_enabled": true,
+    "background_music_volume": 0.10,
+    "background_music_subdir": "eternal",
+    "background_music_tags": [
+      "ambient+peaceful",
+      "cinematic+emotional",
+      "orchestral+calm",
+      "piano+ambient",
+      "spiritual+ambient",
+      "acoustic+gentle"
+    ],
+    "editly_enabled": false,
+    "subtitle_margin_v": 120,
+    "dialogue_pause_sec": 0.5,
+    "edge_rate": "-5%",
+    "edge_pitch": "+0Hz",
+    "edge_volume": "+0%",
+    "hyperframes_enabled": true,
+    "hyperframes_placeholder": true,
+    "hyperframes_quality": "standard",
+    "hyperframes_workers": 1,
+    "hyperframes_low_memory": true,
+    "video_crf": 20,
+    "render_preset": "fast"
+  }
+}

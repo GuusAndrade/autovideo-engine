@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://autovideo.local/schemas/doomsday_script.schema.json",
+  "title": "Doomsday Files Episode Script",
+  "description": "Schema cinematográfico para The Doomsday Files. Estende stock_script com série, beats de retenção e intro de simulação.",
+  "allOf": [
+    { "$ref": "stock_script.schema.json" },
+    {
+      "type": "object",
+      "required": ["series"],
+      "properties": {
+        "series": { "$ref": "#/$defs/series" },
+        "intro": { "$ref": "#/$defs/doomsday_intro" },
+        "scenes": {
+          "items": { "$ref": "#/$defs/doomsday_scene" }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "series": {
+      "type": "object",
+      "required": ["season", "episode", "doomsday_file", "slug"],
+      "properties": {
+        "id": { "type": "string", "const": "doomsday_files" },
+        "name": { "type": "string", "default": "The Doomsday Files" },
+        "season": { "type": "integer", "minimum": 1 },
+        "episode": { "type": "integer", "minimum": 1 },
+        "doomsday_file": {
+          "type": "string",
+          "pattern": "^\\d{3}$",
+          "description": "Número do arquivo classificado (001–999)"
+        },
+        "slug": { "type": "string", "pattern": "^[a-z0-9_]+$" }
+      }
+    },
+    "doomsday_intro": {
+      "type": "object",
+      "properties": {
+        "type": { "enum": ["simulation", "legacy"] },
+        "enabled": { "type": "boolean" },
+        "doomsday_file": { "type": "string" },
+        "subject": { "type": "string", "description": "ex: Planet Earth" },
+        "status_lines": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "duration_sec": { "type": "number" },
+        "animation": {
+          "type": "object",
+          "properties": {
+            "text": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      }
+    },
+    "doomsday_scene": {
+      "type": "object",
+      "required": ["id", "purpose", "narration", "pexels_keywords"],
+      "properties": {
+        "purpose": {
+          "type": "string",
+          "enum": [
+            "SIMULATION_BOOT",
+            "COLD_OPEN",
+            "MAIN_QUESTION",
+            "FIRST_CONSEQUENCE",
+            "ESCALATION",
+            "PLOT_TWIST",
+            "SECOND_CONSEQUENCE",
+            "NEW_DISCOVERY",
+            "EVERYTHING_WORSENS",
+            "HOPE",
+            "SCIENCE_EXPLANATION",
+            "CTA"
+          ]
+        },
+        "retention_score": {
+          "type": ["integer", "null"],
+          "minimum": 1,
+          "maximum": 10
+        },
+        "emotion": { "type": "string" },
+        "camera": { "type": "string", "description": "Direção de câmera editorial" },
+        "pexels_keywords": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string" }
+        }
+      }
+    }
+  }
+}

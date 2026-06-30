@@ -1,0 +1,24 @@
+---
+description: Regras para roteiros JSON do canal The Doomsday Files
+globs: projects/doomsday/**/*.json
+alwaysApply: false
+---
+
+# Doomsday Files — Script JSON
+
+Ao criar ou editar episódios em `projects/doomsday/scripts/`:
+
+1. **Schema:** seguir `autovideo_engine/schemas/doomsday_script.schema.json`
+2. **12 beats:** ordem fixa em `retention_rules.md` — cada cena tem `purpose`
+3. **~1.000 palavras** de narração em inglês (en-US)
+4. **Pexels only:** usar `pexels_keywords` (nunca pixabay) — 2–4 palavras, inglês, filmável
+5. **Abertura simulation:** `intro.type: simulation` + cena `SIMULATION_BOOT` com `narration: ""`
+6. **COLD_OPEN:** frases curtas. "At exactly [time]… something impossible happened."
+7. **Campos por cena:** `purpose`, `retention_score`, `emotion`, `energy`, `music_intensity`, `tts_rate`, `pause_after`, `visual_priority`, `broll_density`, `fact_type`, `camera`, `narration`, `pexels_keywords`
+8. **tts_rate** negativo em twists ("-5%" a "-10%"); **pause_after** 500–900ms após frases de impacto
+9. **visual_priority HIGH** em COLD_OPEN e PLOT_TWIST; **fact_type speculation** para hipóteses
+10. **Não** começar com "Hey guys" ou contexto antes do gancho
+11. **CTA** final menciona "The Doomsday Files" e próximo cenário
+12. `series.doomsday_file` deve bater com o número do episódio (ex: "002")
+
+Referências: `roteiro_base.md`, `retention_rules.md`, `scripts/_beat_template.json`

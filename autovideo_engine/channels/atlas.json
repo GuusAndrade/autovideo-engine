@@ -1,0 +1,29 @@
+{
+  "id": "atlas",
+  "name": "Atlas",
+  "pipeline": "atlas",
+  "defaults": {
+    "assets_dir": "./assets/atlas",
+    "ken_burns_enabled": false,
+    "crossfade_enabled": false,
+    "clip_fade_duration": 0.35,
+    "color_grade_enabled": false,
+    "sharpen_enabled": true,
+    "background_music_volume": 0.08,
+    "background_music_tags": [
+      "cinematic+suspense",
+      "dark+ambient",
+      "mystery+orchestral",
+      "sci-fi+ambient",
+      "tension+strings"
+    ],
+    "subtitle_margin_v": 110,
+    "dialogue_pause_sec": 0.25,
+    "edge_rate": "-4%",
+    "edge_pitch": "+2Hz",
+    "edge_volume": "+0%",
+    "tts_provider": "gemini",
+    "video_crf": 18,
+    "render_preset": "fast"
+  }
+}

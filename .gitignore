@@ -1,0 +1,16 @@
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+temp_clips/
+cache/
+output/
+*.mp4
+
+# Mídia de entrada (mantém estrutura de pastas)
+input/audio/*
+!input/audio/.gitkeep
+input/scripts/*
+!input/scripts/sample_roteiro.txt

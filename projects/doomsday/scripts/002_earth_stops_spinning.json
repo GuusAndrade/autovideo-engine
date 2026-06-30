@@ -1,0 +1,980 @@
+{
+  "$schema": "../../../autovideo_engine/schemas/doomsday_script.schema.json",
+  "series": {
+    "id": "doomsday_files",
+    "season": 1,
+    "episode": 2,
+    "doomsday_file": "002",
+    "slug": "earth_stops_spinning"
+  },
+  "video": {
+    "title": "What If Earth Suddenly Stopped Spinning?",
+    "episode_id": "002_earth_stops_spinning",
+    "channel": "The Doomsday Files",
+    "language": "en-US",
+    "duration_target": "8:30",
+    "voice": "am_michael",
+    "tts_provider": "kokoro",
+    "music_style": "cinematic suspense",
+    "music_file": "mixkit-fallen-asper-565.mp3",
+    "music_volume": 0.10
+  },
+  "intro": {
+    "type": "simulation",
+    "enabled": true,
+    "doomsday_file": "002",
+    "subject": "Planet Earth",
+    "status_lines": [
+      "Simulation Ready",
+      "Running..."
+    ],
+    "duration_sec": 8,
+    "animation": {
+      "text": [
+        "THE DOOMSDAY FILES",
+        "DOOMSDAY FILE #002",
+        "Status: Planet Earth",
+        "Simulation Ready",
+        "Running..."
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "purpose": "SIMULATION_BOOT",
+      "timestamp": "00:00",
+      "duration_sec": 8,
+      "retention_score": null,
+      "emotion": "Curiosity",
+      "narration": "",
+      "pexels_keywords": [
+        "earth from space",
+        "planet earth",
+        "space view earth"
+      ],
+      "visual_priority": "HIGH",
+      "broll_density": "high",
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 2,
+      "purpose": "MAIN_QUESTION",
+      "timestamp": "00:08",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "For the next few minutes, forget everything you think you know about Earth. Imagine that today begins exactly like every other day.",
+      "pexels_keywords": [
+        "sunrise city",
+        "morning skyline",
+        "peaceful morning"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 3,
+      "purpose": "MAIN_QUESTION",
+      "timestamp": "00:20",
+      "duration_sec": 9,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "Your alarm goes off. You make coffee. You grab your keys.",
+      "pexels_keywords": [
+        "alarm clock",
+        "coffee kitchen",
+        "keys door"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 4,
+      "purpose": "MAIN_QUESTION",
+      "timestamp": "00:29",
+      "duration_sec": 10,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "People rush to work. Children walk into school. Airplanes climb into the morning sky.",
+      "pexels_keywords": [
+        "morning commute",
+        "school children",
+        "airplane sky"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 5,
+      "purpose": "MAIN_QUESTION",
+      "timestamp": "00:39",
+      "duration_sec": 8,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "Nothing feels unusual. The world seems perfectly normal.",
+      "pexels_keywords": [
+        "peaceful city",
+        "calm morning",
+        "sunny street"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 6,
+      "purpose": "MAIN_QUESTION",
+      "timestamp": "00:47",
+      "duration_sec": 9,
+      "retention_score": 8,
+      "emotion": "Curiosity",
+      "narration": "But hidden beneath your feet, our planet is doing something incredible.",
+      "pexels_keywords": [
+        "earth layers",
+        "planet core",
+        "globe spin"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 7,
+      "purpose": "MAIN_QUESTION",
+      "timestamp": "00:56",
+      "duration_sec": 11,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "Right now, Earth is spinning at nearly one thousand seven hundred kilometers per hour near the equator.",
+      "pexels_keywords": [
+        "earth spinning",
+        "equator globe",
+        "planet rotation"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "fact_type": "scientific"
+    },
+    {
+      "id": 8,
+      "purpose": "MAIN_QUESTION",
+      "timestamp": "01:07",
+      "duration_sec": 11,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "And you are moving with it. You do not feel it. You never notice it.",
+      "pexels_keywords": [
+        "crowd walking",
+        "city traffic",
+        "people street"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 9,
+      "purpose": "MAIN_QUESTION",
+      "timestamp": "01:18",
+      "duration_sec": 9,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "Because everything around you moves at exactly the same speed.",
+      "pexels_keywords": [
+        "highway flow",
+        "train moving",
+        "busy road"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 10,
+      "purpose": "MAIN_QUESTION",
+      "timestamp": "01:27",
+      "duration_sec": 10,
+      "retention_score": 9,
+      "emotion": "Curiosity",
+      "narration": "But what if that suddenly changed? Not tomorrow. Not next year. Right now.",
+      "pexels_keywords": [
+        "storm clouds",
+        "dark horizon",
+        "dramatic sky"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "energy": 8
+    },
+    {
+      "id": 11,
+      "purpose": "COLD_OPEN",
+      "timestamp": "01:37",
+      "duration_sec": 9,
+      "retention_score": 10,
+      "emotion": "Curiosity",
+      "narration": "At exactly eight seventeen in the morning, the impossible happens.",
+      "pexels_keywords": [
+        "digital clock",
+        "morning city",
+        "sunrise urban"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "tts_rate": "-5%"
+    },
+    {
+      "id": 12,
+      "purpose": "COLD_OPEN",
+      "timestamp": "01:46",
+      "duration_sec": 8,
+      "retention_score": 10,
+      "emotion": "Curiosity",
+      "narration": "Earth stops spinning.",
+      "pexels_keywords": [
+        "earth from space",
+        "planet still",
+        "space earth"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "tts_rate": "-12%",
+      "visual_priority": "HIGH"
+    },
+    {
+      "id": 13,
+      "purpose": "COLD_OPEN",
+      "timestamp": "01:54",
+      "duration_sec": 8,
+      "retention_score": 10,
+      "emotion": "Curiosity",
+      "narration": "Not gradually. Not over hours. Instantly.",
+      "pexels_keywords": [
+        "earth orbit dark",
+        "frozen planet",
+        "space view"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "music_intensity": 9,
+      "pause_after": 800
+    },
+    {
+      "id": 14,
+      "purpose": "FIRST_CONSEQUENCE",
+      "timestamp": "02:02",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "For a fraction of a second, nothing seems different. Your coffee is still warm. Your phone is still in your hand.",
+      "pexels_keywords": [
+        "coffee steam",
+        "smartphone hand",
+        "quiet morning"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 15,
+      "purpose": "FIRST_CONSEQUENCE",
+      "timestamp": "02:14",
+      "duration_sec": 9,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "Traffic lights remain green. Birds are still in the air.",
+      "pexels_keywords": [
+        "traffic lights",
+        "birds flying",
+        "city normal"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 16,
+      "purpose": "FIRST_CONSEQUENCE",
+      "timestamp": "02:23",
+      "duration_sec": 8,
+      "retention_score": 9,
+      "emotion": "Curiosity",
+      "narration": "Then reality catches up.",
+      "pexels_keywords": [
+        "disaster impact",
+        "city shock",
+        "urban chaos"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "pause_after": 500
+    },
+    {
+      "id": 17,
+      "purpose": "FIRST_CONSEQUENCE",
+      "timestamp": "02:31",
+      "duration_sec": 9,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "The ground beneath your feet has stopped. But you have not.",
+      "pexels_keywords": [
+        "people panic",
+        "street chaos",
+        "crowd running"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "broll_density": "high"
+    },
+    {
+      "id": 18,
+      "purpose": "FIRST_CONSEQUENCE",
+      "timestamp": "02:40",
+      "duration_sec": 11,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "Neither has your car. Neither has every airplane crossing the sky. Neither has the atmosphere itself.",
+      "pexels_keywords": [
+        "car crash",
+        "plane sky",
+        "wind blast"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "visual_priority": "HIGH"
+    },
+    {
+      "id": 19,
+      "purpose": "FIRST_CONSEQUENCE",
+      "timestamp": "02:51",
+      "duration_sec": 11,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "Everything not firmly attached to the planet continues moving at hundreds of kilometers per hour.",
+      "pexels_keywords": [
+        "debris wind",
+        "flying objects",
+        "wind destruction"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "fact_type": "scientific"
+    },
+    {
+      "id": 20,
+      "purpose": "ESCALATION",
+      "timestamp": "03:02",
+      "duration_sec": 10,
+      "retention_score": 9,
+      "emotion": "Curiosity",
+      "narration": "In less than a heartbeat, cities become disaster zones. Cars slide uncontrollably across highways.",
+      "pexels_keywords": [
+        "destroyed city",
+        "highway crash",
+        "urban ruins"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 21,
+      "purpose": "ESCALATION",
+      "timestamp": "03:12",
+      "duration_sec": 10,
+      "retention_score": 9,
+      "emotion": "Curiosity",
+      "narration": "Glass explodes from skyscrapers. Power lines snap. Bridges twist under impossible forces.",
+      "pexels_keywords": [
+        "glass breaking",
+        "power lines",
+        "bridge collapse"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 22,
+      "purpose": "ESCALATION",
+      "timestamp": "03:22",
+      "duration_sec": 9,
+      "retention_score": 9,
+      "emotion": "Curiosity",
+      "narration": "Millions of people have no idea what just happened.",
+      "pexels_keywords": [
+        "shock crowd",
+        "emergency street",
+        "confused people"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 23,
+      "purpose": "PLOT_TWIST",
+      "timestamp": "03:31",
+      "duration_sec": 8,
+      "retention_score": 10,
+      "emotion": "Curiosity",
+      "narration": "But this is only the beginning.",
+      "pexels_keywords": [
+        "ominous storm",
+        "dark clouds",
+        "disaster horizon"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "tts_rate": "-8%",
+      "pause_after": 600
+    },
+    {
+      "id": 24,
+      "purpose": "PLOT_TWIST",
+      "timestamp": "03:39",
+      "duration_sec": 10,
+      "retention_score": 10,
+      "emotion": "Curiosity",
+      "narration": "Because the first impact is not what destroys civilization. The atmosphere is.",
+      "pexels_keywords": [
+        "mega hurricane",
+        "extreme storm",
+        "wind planet"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "visual_priority": "HIGH"
+    },
+    {
+      "id": 25,
+      "purpose": "PLOT_TWIST",
+      "timestamp": "03:49",
+      "duration_sec": 10,
+      "retention_score": 10,
+      "emotion": "Curiosity",
+      "narration": "And what happens next makes every hurricane in human history look insignificant.",
+      "pexels_keywords": [
+        "cyclone ocean",
+        "tornado power",
+        "storm aerial"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "fact_type": "speculation"
+    },
+    {
+      "id": 26,
+      "purpose": "SECOND_CONSEQUENCE",
+      "timestamp": "03:59",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "When the solid Earth stops, the sky above it does not. Our atmosphere is a separate ocean of air, and it keeps racing eastward at more than one thousand kilometers per hour, dragging storms across continents that never had time to prepare.",
+      "pexels_keywords": [
+        "atmosphere earth",
+        "wind storm",
+        "clouds fast"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "fact_type": "scientific"
+    },
+    {
+      "id": 27,
+      "purpose": "SECOND_CONSEQUENCE",
+      "timestamp": "04:11",
+      "duration_sec": 12,
+      "retention_score": 9,
+      "emotion": "Curiosity",
+      "narration": "Within minutes, winds appear that no forecast has ever named. They are not regional storms. They are planetary, and they do not care about borders, wealth, or warning systems.",
+      "pexels_keywords": [
+        "global weather",
+        "storm map",
+        "wind disaster"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 28,
+      "purpose": "SECOND_CONSEQUENCE",
+      "timestamp": "04:23",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "From the equator to the poles, a wall of air erases forests, farms, and cities that took centuries to build. What remains is not damaged. It is simply gone.",
+      "pexels_keywords": [
+        "forest destroyed",
+        "wind land",
+        "farm storm"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "energy": 9
+    },
+    {
+      "id": 29,
+      "purpose": "SECOND_CONSEQUENCE",
+      "timestamp": "04:35",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "If the greatest hurricane ever recorded were a whisper, this would be a scream crossing every continent at once, louder than anything in human memory.",
+      "pexels_keywords": [
+        "hurricane extreme",
+        "cyclone land",
+        "storm satellite"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 30,
+      "purpose": "NEW_DISCOVERY",
+      "timestamp": "04:47",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "When the solid Earth stops, the sky above it does not. Our atmosphere is a separate ocean of air, and it keeps racing eastward at more than one thousand kilometers per hour, dragging storms across continents that never had time to prepare, warn, or even understand what was coming.",
+      "pexels_keywords": [
+        "ocean storm",
+        "rough sea",
+        "dark waves"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "pause_after": 500
+    },
+    {
+      "id": 31,
+      "purpose": "NEW_DISCOVERY",
+      "timestamp": "04:59",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "Seas that once felt gentle now rise into waves taller than the tallest buildings on Earth, rolling toward every coastline like a slow-motion weapon.",
+      "pexels_keywords": [
+        "giant wave",
+        "tsunami ocean",
+        "huge wave"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "visual_priority": "HIGH"
+    },
+    {
+      "id": 32,
+      "purpose": "NEW_DISCOVERY",
+      "timestamp": "05:11",
+      "duration_sec": 12,
+      "retention_score": 9,
+      "emotion": "Curiosity",
+      "narration": "Tsunamis do not strike one coast. They strike all of them at the same time, and there is no high ground far enough away.",
+      "pexels_keywords": [
+        "tsunami coast",
+        "flood city",
+        "wave crash"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 33,
+      "purpose": "NEW_DISCOVERY",
+      "timestamp": "05:23",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "New York, Tokyo, Mumbai, Lagos, Lisbon—every great harbor meets the same moving mountain of water, and none of them were designed for a world that stopped.",
+      "pexels_keywords": [
+        "harbor city",
+        "coastal port",
+        "skyline sea"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 34,
+      "purpose": "EVERYTHING_WORSENS",
+      "timestamp": "05:35",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Despair",
+      "narration": "Then the oceans answer. Water obeys momentum just like you do, and the seas have been moving with the planet since they first formed. When the crust stops, that ancient motion becomes a weapon aimed at every shore on Earth.",
+      "pexels_keywords": [
+        "abandoned city",
+        "blackout urban",
+        "ruins night"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 35,
+      "purpose": "PLOT_TWIST",
+      "timestamp": "05:47",
+      "duration_sec": 12,
+      "retention_score": 10,
+      "emotion": "Curiosity",
+      "narration": "But here is what almost nobody considers. Stopping Earth's spin is not a one-day catastrophe. It is the opening chapter of a much longer extinction.",
+      "pexels_keywords": [
+        "earth terminator",
+        "half dark planet",
+        "orbit still"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "tts_rate": "-7%"
+    },
+    {
+      "id": 36,
+      "purpose": "PLOT_TWIST",
+      "timestamp": "05:59",
+      "duration_sec": 12,
+      "retention_score": 10,
+      "emotion": "Curiosity",
+      "narration": "Without rotation, one hemisphere faces the Sun for months on end. The other is locked in endless night, and neither side gets to recover.",
+      "pexels_keywords": [
+        "endless sun",
+        "dark hemisphere",
+        "day night earth"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "visual_priority": "HIGH"
+    },
+    {
+      "id": 37,
+      "purpose": "EVERYTHING_WORSENS",
+      "timestamp": "06:11",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "On the day side, temperatures climb until the air itself becomes lethal. Oceans near the equator begin to boil, and the sky turns into a furnace.",
+      "pexels_keywords": [
+        "extreme heat",
+        "boiling steam",
+        "desert sun"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "music_intensity": 9,
+      "fact_type": "speculation"
+    },
+    {
+      "id": 38,
+      "purpose": "EVERYTHING_WORSENS",
+      "timestamp": "06:23",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "In a single day, hundreds of millions of lives are gone. Power grids fail worldwide. Governments go silent. Hospitals lose power. Air traffic control vanishes. The modern world ends before the sun has even set twice on the ruins.",
+      "pexels_keywords": [
+        "frozen city",
+        "ice ocean",
+        "aurora night"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "broll_density": "high"
+    },
+    {
+      "id": 39,
+      "purpose": "EVERYTHING_WORSENS",
+      "timestamp": "06:35",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "And while humanity fights heat on one side and cold on the other, another invisible killer arrives from space, silent and unstoppable.",
+      "pexels_keywords": [
+        "space danger",
+        "solar radiation",
+        "night sky"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 40,
+      "purpose": "EVERYTHING_WORSENS",
+      "timestamp": "06:47",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "Earth's magnetic field, generated by the motion of our core, begins to weaken. Solar radiation pours through the failing shield like light through cracked glass.",
+      "pexels_keywords": [
+        "solar flare",
+        "magnetic field",
+        "radiation sun"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "visual_priority": "HIGH",
+      "fact_type": "scientific"
+    },
+    {
+      "id": 41,
+      "purpose": "EVERYTHING_WORSENS",
+      "timestamp": "06:59",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "On the surface, survival becomes a statistical accident. Depth, latitude, and blind luck decide who remains, and the odds are merciless.",
+      "pexels_keywords": [
+        "wasteland ruins",
+        "empty world",
+        "apocalypse land"
+      ],
+      "transition": "crossfade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "energy": 10
+    },
+    {
+      "id": 42,
+      "purpose": "HOPE",
+      "timestamp": "07:11",
+      "duration_sec": 10,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "On the day side, temperatures climb until the air itself becomes lethal. Oceans near the equator begin to boil, and the sky turns into a furnace that no shelter on the surface was ever built to survive.",
+      "pexels_keywords": [
+        "survivor silhouette",
+        "lone figure",
+        "hope horizon"
+      ],
+      "transition": "fade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "tts_rate": "-5%"
+    },
+    {
+      "id": 43,
+      "purpose": "HOPE",
+      "timestamp": "07:21",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "Deep underground bunkers built for war. Submarine crews trapped beneath the waves. Scientists already living at the edges of the world.",
+      "pexels_keywords": [
+        "bunker dark",
+        "submarine interior",
+        "arctic base"
+      ],
+      "transition": "fade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "broll_density": "high"
+    },
+    {
+      "id": 44,
+      "purpose": "HOPE",
+      "timestamp": "07:33",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "And a narrow ring between eternal day and eternal night, where temperatures might remain survivable long enough for a fraction of humanity to cling to existence.",
+      "pexels_keywords": [
+        "twilight zone",
+        "sunset horizon",
+        "dawn mountains"
+      ],
+      "transition": "fade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "fact_type": "speculation"
+    },
+    {
+      "id": 45,
+      "purpose": "HOPE",
+      "timestamp": "07:45",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "And while humanity fights heat on one side and cold on the other, another invisible killer arrives from space, silent and unstoppable, stripping away the protection we never see and rarely thank.",
+      "pexels_keywords": [
+        "ruins civilization",
+        "broken highway",
+        "lost world"
+      ],
+      "transition": "fade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 46,
+      "purpose": "SCIENCE_EXPLANATION",
+      "timestamp": "07:57",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "Earth's magnetic field, generated by the motion of our core, begins to weaken. Solar radiation pours through the failing shield like light through cracked glass, rewriting the rules of life on the surface.",
+      "pexels_keywords": [
+        "peaceful earth",
+        "blue planet",
+        "calm space"
+      ],
+      "transition": "fade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "fact_type": "scientific"
+    },
+    {
+      "id": 47,
+      "purpose": "SCIENCE_EXPLANATION",
+      "timestamp": "08:09",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "Earth's angular momentum is so vast that stopping it instantly would require more energy than our species has ever produced, controlled, or even imagined.",
+      "pexels_keywords": [
+        "physics scale",
+        "earth momentum",
+        "energy space"
+      ],
+      "transition": "fade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "fact_type": "scientific"
+    },
+    {
+      "id": 48,
+      "purpose": "SCIENCE_EXPLANATION",
+      "timestamp": "08:21",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "The Moon's gravity, tidal friction, and billions of years of inertia keep our spinning world remarkably stable, even when we pretend it stands still.",
+      "pexels_keywords": [
+        "moon earth",
+        "tidal forces",
+        "stable orbit"
+      ],
+      "transition": "fade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "fact_type": "scientific"
+    },
+    {
+      "id": 49,
+      "purpose": "SCIENCE_EXPLANATION",
+      "timestamp": "08:33",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "So this file remains a simulation. But simulations reveal a truth we rarely consider when the morning feels ordinary.",
+      "pexels_keywords": [
+        "earth sunrise",
+        "beautiful planet",
+        "nature aerial"
+      ],
+      "transition": "fade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 50,
+      "purpose": "SCIENCE_EXPLANATION",
+      "timestamp": "08:45",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Curiosity",
+      "narration": "Fortunately, in the real world, this almost certainly cannot happen. Nature built safeguards into the system long before humans learned to fear them, and the planet's spin is one of the deepest.",
+      "pexels_keywords": [
+        "morning coffee",
+        "peaceful routine",
+        "calm city"
+      ],
+      "transition": "fade",
+      "music": "cinematic suspense",
+      "sfx": [],
+      "music_intensity": 5
+    },
+    {
+      "id": 51,
+      "purpose": "SCIENCE_EXPLANATION",
+      "timestamp": "08:57",
+      "duration_sec": 12,
+      "retention_score": 7,
+      "emotion": "Wonder",
+      "narration": "One rotation. One magnetic shield. One fragile balance between day and night. That is the miracle beneath your feet every single morning.",
+      "pexels_keywords": [
+        "earth rotation",
+        "aurora earth",
+        "day night balance"
+      ],
+      "transition": "fade",
+      "music": "cinematic suspense",
+      "sfx": []
+    },
+    {
+      "id": 52,
+      "purpose": "CTA",
+      "timestamp": "09:09",
+      "duration_sec": 10,
+      "retention_score": 7,
+      "emotion": "Inspiration",
+      "narration": "Subscribe to The Doomsday Files, and step into humanity's next impossible scenario. Because the next simulation is already loading.",
+      "pexels_keywords": [
+        "earth stars",
+        "galaxy cosmos",
+        "space journey"
+      ],
+      "transition": "fade",
+      "music": "cinematic suspense",
+      "sfx": []
+    }
+  ],
+  "metadata": {
+    "youtube_title": "What If Earth Suddenly Stopped Spinning?",
+    "thumbnail_text": "EARTH STOPS SPINNING?",
+    "youtube_tags": [
+      "what if",
+      "earth stops spinning",
+      "science documentary",
+      "simulation",
+      "doomsday",
+      "physics"
+    ],
+    "word_count": 1041,
+    "scene_count": 52,
+    "estimated_runtime_sec": 559,
+    "version": "v2"
+  }
+}

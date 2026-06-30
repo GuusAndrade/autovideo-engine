@@ -1,0 +1,236 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://autovideo.local/schemas/stock_script.schema.json",
+  "title": "Autovideo Stock Script",
+  "description": "Roteiro definitivo para o pipeline Stock (Pexels + Kokoro/Edge TTS). Campos marcados com x-autovideo são usados pelo render hoje; os demais são editoriais ou reservados para versões futuras.",
+  "type": "object",
+  "required": ["video", "scenes"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "series": { "$ref": "#/$defs/series" },
+    "video": { "$ref": "#/$defs/video" },
+    "intro": { "$ref": "#/$defs/intro" },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/scene" }
+    },
+    "metadata": { "$ref": "#/$defs/metadata" }
+  },
+  "$defs": {
+    "series": {
+      "type": "object",
+      "description": "Metadados de série (Doomsday Files)",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "season": { "type": "integer", "minimum": 1 },
+        "episode": { "type": "integer", "minimum": 1 },
+        "doomsday_file": { "type": "string", "pattern": "^\\d{3}$" },
+        "slug": { "type": "string" }
+      }
+    },
+    "video": {
+      "type": "object",
+      "required": ["title", "language"],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "description": "x-autovideo: título do vídeo / nome do arquivo de saída"
+        },
+        "episode_id": {
+          "type": "string",
+          "description": "x-autovideo: slug estável (ex: earth_stops_spinning_v2)"
+        },
+        "channel": {
+          "type": "string",
+          "description": "Editorial — ex: stock, The Doomsday Files"
+        },
+        "language": {
+          "type": "string",
+          "description": "x-autovideo: en-US, pt-BR, etc."
+        },
+        "duration_target": {
+          "type": "string",
+          "pattern": "^\\d+:\\d{2}$",
+          "description": "Meta editorial — ex: 8:00 (~1000 palavras em inglês com Kokoro)"
+        },
+        "voice": {
+          "type": "string",
+          "description": "x-autovideo: voz Kokoro (am_michael) ou Edge (en-US-EricNeural)"
+        },
+        "tts_provider": {
+          "type": "string",
+          "enum": ["kokoro", "edge"],
+          "description": "x-autovideo: motor de narração"
+        },
+        "music_style": {
+          "type": "string",
+          "description": "x-autovideo: hint para busca de trilha (Jamendo tags)"
+        },
+        "resolution": {
+          "type": "string",
+          "description": "Reservado — hoje 1080p/4K vem do preset CLI"
+        }
+      }
+    },
+    "intro": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "type": { "type": "string", "enum": ["simulation", "legacy"] },
+        "enabled": {
+          "type": "boolean",
+          "default": false,
+          "description": "Reservado — animação THE DOOMSDAY FILES ainda não renderizada"
+        },
+        "doomsday_file": { "type": "string" },
+        "subject": { "type": "string" },
+        "status_lines": { "type": "array", "items": { "type": "string" } },
+        "animation": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "text": {
+              "type": "array",
+              "items": { "type": "string" },
+              "minItems": 1
+            },
+            "duration_sec": { "type": "number", "minimum": 1 }
+          }
+        }
+      }
+    },
+    "scene": {
+      "type": "object",
+      "required": ["id", "narration", "pexels_keywords"],
+      "additionalProperties": true,
+      "properties": {
+        "id": { "type": "integer", "minimum": 1 },
+        "purpose": {
+          "type": "string",
+          "description": "Beat de retenção — ex: COLD_OPEN, PLOT_TWIST"
+        },
+        "timestamp": {
+          "type": "string",
+          "description": "Editorial — calculado automaticamente se omitido"
+        },
+        "duration_sec": {
+          "type": "number",
+          "minimum": 1,
+          "description": "x-autovideo: duração alvo do bloco (sync com B-roll)"
+        },
+        "hook_level": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10,
+          "description": "Legado — preferir retention_score"
+        },
+        "retention_score": {
+          "type": ["integer", "null"],
+          "minimum": 1,
+          "maximum": 10,
+          "description": "Editorial — intensidade do gancho (1–10)"
+        },
+        "emotion": {
+          "type": "string",
+          "description": "Editorial — emoção alvo da cena"
+        },
+        "energy": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10,
+          "description": "x-autovideo: energia narrativa; fallback para volume da trilha"
+        },
+        "music_intensity": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10,
+          "description": "x-autovideo: intensidade da trilha (escala volume global)"
+        },
+        "tts_rate": {
+          "type": "string",
+          "description": "x-autovideo: velocidade TTS por cena (ex: -5%, +10%)"
+        },
+        "pause_after": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5000,
+          "description": "x-autovideo: silêncio após a cena, em milissegundos"
+        },
+        "pause_after_ms": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5000,
+          "description": "Alias de pause_after"
+        },
+        "visual_priority": {
+          "type": "string",
+          "enum": ["HIGH", "MEDIUM", "LOW"],
+          "description": "x-autovideo: HIGH exige 1080p+ no Pexels"
+        },
+        "broll_density": {
+          "type": "string",
+          "enum": ["high", "medium", "low"],
+          "description": "x-autovideo: high força cutaway B-roll extra"
+        },
+        "fact_type": {
+          "type": "string",
+          "enum": ["scientific", "speculation", "historical"],
+          "description": "Editorial — credibilidade; speculation = hipótese explícita"
+        },
+        "camera": {
+          "type": "string",
+          "description": "Editorial — direção de câmera / enquadramento"
+        },
+        "narration": {
+          "type": "string",
+          "minLength": 1,
+          "description": "x-autovideo: texto lido pelo TTS (1 cena = 1 bloco Pexels)"
+        },
+        "pexels_keywords": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 5,
+          "items": { "type": "string", "minLength": 2 },
+          "description": "x-autovideo: 2–4 palavras em inglês, cenas filmáveis"
+        },
+        "image_prompt": {
+          "type": "string",
+          "description": "Reservado — geração de imagem (não usado no stock Pexels)"
+        },
+        "transition": {
+          "type": "string",
+          "enum": ["fade", "crossfade", "glitch", "zoom", "flash", "cut"],
+          "description": "Reservado — transições Editly/FFmpeg por cena"
+        },
+        "music": {
+          "type": "string",
+          "description": "Reservado — trilha por cena (hoje é mix global)"
+        },
+        "sfx": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Reservado — efeitos sonoros"
+        },
+        "subtitle_breaks": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Reservado — quebras manuais de legenda"
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "youtube_tags": { "type": "array", "items": { "type": "string" } },
+        "youtube_description": { "type": "string" },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}
